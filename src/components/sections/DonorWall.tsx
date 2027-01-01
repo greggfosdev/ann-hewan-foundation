@@ -1,9 +1,3 @@
-const impactStats = [
-  { label: "Total Raised This Year", value: "$3,500" },
-  { label: "Donors This Month", value: "7" },
-  { label: "Recurring Donors", value: "12" },
-];
-
 export function DonorWall() {
   return (
     <section className="bg-sand py-24 sm:py-32">
@@ -21,45 +15,31 @@ export function DonorWall() {
           </p>
         </div>
 
-        <div className="mt-16 mx-auto max-w-xl">
-          <div className="space-y-6">
-            {impactStats.map((stat) => (
-              <div
-                key={stat.label}
-                className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-gray-900/5"
-              >
-                <p className="text-sm text-gray-600">{stat.label}</p>
-                <p className="mt-2 text-4xl font-bold text-gold">{stat.value}</p>
-              </div>
-            ))}
-
-            <div className="rounded-2xl bg-gradient-to-br from-gold to-gold-dark p-6 text-white">
-              <p className="font-semibold">Become a Monthly Donor</p>
-              <p className="mt-2 text-sm text-gold-light">
-                Join 12 recurring donors and make 12x the impact with a monthly
-                gift.
-              </p>
-              <a
-                href="/donate"
-                className="mt-4 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-gold-dark hover:bg-gray-100 transition-colors"
-              >
-                Give Monthly
-                <svg
-                  className="h-4 w-4"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  strokeWidth="2"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
+        <div className="mx-auto mt-16 max-w-xl rounded-2xl bg-gradient-to-br from-gold to-gold-dark p-6 text-white">
+          <p className="font-semibold">Become a Monthly Donor</p>
+          <p className="mt-2 text-sm text-gold-light">
+            A monthly gift helps sustain school meals, education support,
+            and community programs throughout the year.
+          </p>
+          <a
+            href="/donate"
+            className="mt-4 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-gold-dark hover:bg-gray-100 transition-colors"
+          >
+            Give Monthly
+            <svg
+              className="h-4 w-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth="2"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+              />
+            </svg>
+          </a>
         </div>
       </div>
     </section>

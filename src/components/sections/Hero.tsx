@@ -15,7 +15,7 @@ interface HeroProps {
 const stats = [
   { value: "150+", label: "Children Fed Daily" },
   { value: "300+", label: "Students Supported" },
-  { value: "15", label: "Years of Service" },
+  { value: "2010", label: "Foundation Established" },
   { value: "100%", label: "To Programs" },
 ];
 

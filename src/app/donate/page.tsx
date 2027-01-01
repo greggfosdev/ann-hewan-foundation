@@ -41,20 +41,20 @@ export default function DonatePage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-4 py-6 sm:grid-cols-4">
             <div className="text-center">
-              <p className="text-2xl font-bold text-gold">$25</p>
-              <p className="mt-1 text-xs text-gray-600">Feeds a child breakfast for a week</p>
+              <p className="font-semibold text-gold-dark">School Meals</p>
+              <p className="mt-1 text-xs text-gray-600">Help provide nutritious breakfasts</p>
             </div>
             <div className="text-center">
-              <p className="text-2xl font-bold text-gold">$55</p>
-              <p className="mt-1 text-xs text-gray-600">Provides school supplies for a student</p>
+              <p className="font-semibold text-gold-dark">School Supplies</p>
+              <p className="mt-1 text-xs text-gray-600">Help equip students for class</p>
             </div>
             <div className="text-center">
-              <p className="text-2xl font-bold text-gold">$85</p>
-              <p className="mt-1 text-xs text-gray-600">Assists with a uniform and textbooks</p>
+              <p className="font-semibold text-gold-dark">Uniforms &amp; Textbooks</p>
+              <p className="mt-1 text-xs text-gray-600">Help families cover school essentials</p>
             </div>
             <div className="text-center">
-              <p className="text-2xl font-bold text-gold">$165</p>
-              <p className="mt-1 text-xs text-gray-600">Covers everything for the year</p>
+              <p className="font-semibold text-gold-dark">Community Programs</p>
+              <p className="mt-1 text-xs text-gray-600">Support local projects in St. James</p>
             </div>
           </div>
         </div>
@@ -139,8 +139,8 @@ export default function DonatePage() {
                 <p className="mt-1 text-sm text-gray-600">Children fed daily</p>
               </div>
               <div className="rounded-xl bg-cream p-5 text-center">
-                <p className="text-3xl font-bold text-ocean">15</p>
-                <p className="mt-1 text-sm text-gray-600">Years of service</p>
+                <p className="text-3xl font-bold text-ocean">2010</p>
+                <p className="mt-1 text-sm text-gray-600">Foundation established</p>
               </div>
             </div>
           </div>

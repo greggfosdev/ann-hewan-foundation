@@ -6,9 +6,8 @@ import Link from "next/link";
 export const metadata = getPageMetadata("/programs/playing-fields");
 
 const stats = [
-  { value: "1", label: "Field In Progress" },
   { value: "200+", label: "Youth To Be Served" },
-  { value: "2026", label: "Target Completion" },
+  { value: "2024", label: "Groundbreaking" },
   { value: "100%", label: "Community Led" },
 ];
 
@@ -119,7 +118,7 @@ export default function PlayingFieldsPage() {
       {/* Impact Stats */}
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-3">
             {stats.map((stat) => (
               <div
                 key={stat.label}
@@ -143,7 +142,7 @@ export default function PlayingFieldsPage() {
               Watch the Transformation
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              See our progress as we transform an empty lot into a vibrant community space.
+              Watch the early work to turn an empty lot into a community playing field.
             </p>
           </div>
 
@@ -171,7 +170,7 @@ export default function PlayingFieldsPage() {
               Construction Progress
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              Follow along as we build this community space.
+              See photos from the construction of the playing field.
             </p>
           </div>
 
@@ -204,7 +203,7 @@ export default function PlayingFieldsPage() {
           </div>
 
           <p className="mx-auto mt-6 max-w-2xl text-center text-sm text-gray-500">
-            Construction is underway with community involvement. The field is being built adjacent to the local school.
+            Community members helped with construction next to the local school.
           </p>
         </div>
       </section>
@@ -302,11 +301,11 @@ export default function PlayingFieldsPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Help Us Complete the Field
+              Support Community Recreation
             </h2>
             <p className="mt-6 text-lg text-gray-600">
-              Your support helps us finish construction and create a safe space
-              where youth can play, exercise, and build community together.
+              Your support helps create safe spaces where young people can play,
+              exercise, and spend time together.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
               <Link

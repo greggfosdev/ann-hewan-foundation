@@ -10,7 +10,7 @@ export const metadata = getPageMetadata("/impact");
 const impactStats = [
   { label: "Children Fed Daily", value: "150+", description: "Through our Breakfast Project", color: "gold" },
   { label: "Students Supported", value: "300+", description: "With school supplies, uniforms, and textbooks", color: "ocean" },
-  { label: "Years of Service", value: "15", description: "Serving Goodwill & surrounding communities", color: "coral" },
+  { label: "Foundation Established", value: "2010", description: "Serving Goodwill & surrounding communities", color: "coral" },
   { label: "Meals Served Annually", value: "25,000+", description: "Nutritious breakfasts", color: "gold" },
   { label: "Families Reached", value: "100+", description: "Direct community support", color: "ocean" },
   { label: "Volunteers Engaged", value: "25+", description: "Dedicated community members", color: "coral" },

@@ -241,10 +241,8 @@ export default function BreakfastProjectPage() {
               Help Us Feed More Children
             </h2>
             <p className="mt-6 text-lg text-gray-600">
-              <strong className="text-gold">$25</strong> provides breakfast for
-              one child for an entire month.{" "}
-              <strong className="text-gold">$300</strong> feeds a child for the
-              whole school year.
+              Your gift helps provide nutritious breakfasts so children can
+              start the school day ready to learn.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
               <Link

@@ -37,9 +37,9 @@ const programs = [
   {
     name: "Playing Fields Project",
     description:
-      "Safe recreational spaces transform communities. We're building a playing field that will bring youth together and promote health.",
+      "The project aims to give young people in Goodwill a safe place to play sports, exercise, and spend time together.",
     href: "/programs/playing-fields",
-    stats: { value: "2026", label: "Target Completion" },
+    stats: { value: "2024", label: "Groundbreaking" },
     color: "coral",
     icon: <ProgramIcon kind="community" />,
   },

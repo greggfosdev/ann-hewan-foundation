@@ -16,8 +16,8 @@ const stats: Stat[] = [
     label: "Students Supported",
   },
   {
-    value: 15,
-    label: "Years of Service",
+    value: 2010,
+    label: "Foundation Established",
   },
   {
     value: 100,

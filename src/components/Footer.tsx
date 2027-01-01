@@ -224,8 +224,8 @@ export function Footer() {
             ))}
           </div>
           <p className="mt-8 text-xs leading-5 text-gray-500 md:order-1 md:mt-0">
-            &copy; {new Date().getFullYear()} The Ann Hewan Foundation. All
-            rights reserved.
+            &copy; {Math.max(2027, new Date().getUTCFullYear())} The Ann Hewan
+            Foundation. All rights reserved.
           </p>
         </div>
       </div>

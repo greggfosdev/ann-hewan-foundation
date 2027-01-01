@@ -13,7 +13,7 @@ export const metadata = getPageMetadata("/programs/back-to-school");
 const stats = [
   { value: "300+", label: "Students Supported" },
   { value: "5", label: "Schools Served" },
-  { value: "15", label: "Years Running" },
+  { value: "2015", label: "Initiative Launched" },
   { value: "100%", label: "To Programs" },
 ];
 
@@ -208,19 +208,19 @@ export default function BackToSchoolPage() {
         </div>
       </section>
 
-      {/* Latest raffle update */}
+      {/* 2026 raffle recap */}
       <section className="bg-cream py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl rounded-2xl bg-white p-8 text-center shadow-sm ring-1 ring-gray-900/5 sm:p-10">
             <p className="text-sm font-semibold uppercase tracking-wider text-gold">
-              August 2026 update
+              August 2026 raffle recap
             </p>
             <h2 className="mt-2 text-2xl font-bold text-gray-900 sm:text-3xl">
               Back-to-school raffle completed
             </h2>
             <p className="mt-4 text-gray-600">
               Pete&apos;s 10th Annual Back to School Raffle has concluded, and the
-              $500 Visa gift card was delivered to the winner. Thank you to
+              winner received a $500 cashier&apos;s check. Thank you to
               everyone who supported the initiative.
             </p>
             <Link
@@ -417,42 +417,27 @@ export default function BackToSchoolPage() {
         </div>
       </section>
 
-      {/* Current Campaign */}
+      {/* Program Support */}
       <section className="bg-ocean py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-sm font-semibold uppercase tracking-wider text-ocean-light">
-              Current Campaign
+              Education Support
             </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Back 2 School 2026
+              Support Back 2 School
             </h2>
             <p className="mt-4 text-lg text-ocean-light">
-              Help us provide school supplies, assist with uniforms, and
-              help with textbooks for 200+ students this academic year.
+              Help students in Goodwill and surrounding communities get school
+              supplies, uniforms, and textbooks for the school year.
             </p>
-
-            {/* Progress bar */}
-            <div className="mt-8 mx-auto max-w-md">
-              <div className="flex justify-between text-sm">
-                <span className="font-medium text-white">$875 raised</span>
-                <span className="text-ocean-light">$10,000 goal</span>
-              </div>
-              <div className="mt-2 h-3 w-full overflow-hidden rounded-full bg-white/20">
-                <div
-                  className="h-full rounded-full bg-gold transition-all duration-1000"
-                  style={{ width: "9%" }}
-                />
-              </div>
-              <p className="mt-2 text-sm text-ocean-light">9% complete</p>
-            </div>
 
             <div className="mt-8">
               <Link
-                href="/donate?campaign=back-to-school"
+                href="/donate?program=school"
                 className="inline-flex rounded-full bg-gold px-8 py-4 text-base font-semibold text-white shadow-lg shadow-gold/30 hover:bg-gold-dark hover:shadow-gold/40 transition-all"
               >
-                Contribute to This Campaign
+                Give to Support Students
               </Link>
             </div>
           </div>
@@ -490,10 +475,8 @@ export default function BackToSchoolPage() {
               Equip a Student for Success
             </h2>
             <p className="mt-6 text-lg text-gray-600">
-              <strong className="text-ocean">$50</strong> provides a student with
-              supplies and assists with a uniform or textbooks.{" "}
-              <strong className="text-ocean">$100</strong> covers everything a
-              student needs for the year.
+              Your gift helps students start the school year with backpacks,
+              supplies, uniforms, and textbooks.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
               <Link
