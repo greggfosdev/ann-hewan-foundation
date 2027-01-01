@@ -5,32 +5,26 @@ import Link from "next/link";
 
 export const metadata = getPageMetadata("/programs/playing-fields");
 
-const stats = [
-  { value: "200+", label: "Youth To Be Served" },
-  { value: "2024", label: "Groundbreaking" },
-  { value: "100%", label: "Community Led" },
-];
-
 const features = [
   {
     title: "Community Playing Fields",
     description:
-      "We build and maintain safe, quality playing fields where children and youth can exercise, play sports, and build friendships.",
+      "Safe playing fields give young people space to exercise, play sports, and build friendships.",
   },
   {
     title: "Sports Equipment",
     description:
-      "We provide footballs, netballs, and other sports equipment so children have what they need to play and compete.",
+      "Shared sports equipment helps more young people take part in games and activities.",
   },
   {
-    title: "Youth Sports Leagues",
+    title: "Youth Sports",
     description:
-      "We organize sports leagues and tournaments that teach teamwork, discipline, and healthy competition.",
+      "Organized sports give young people a chance to build skills and learn teamwork.",
   },
   {
     title: "Community Fitness",
     description:
-      "Our fields serve the whole community, providing space for fitness activities, community gatherings, and events.",
+      "Recreation spaces can bring neighbors together for exercise and community gatherings.",
   },
 ];
 
@@ -82,9 +76,8 @@ export default function PlayingFieldsPage() {
               Playing Fields Project
             </h1>
             <p className="mt-6 text-xl leading-8 text-gray-600">
-              Safe recreational spaces transform communities. We build and
-              maintain playing fields that bring youth together, promote health,
-              and create positive outlets for energy and creativity.
+              The Playing Fields Project focuses on safe spaces for young people
+              in Goodwill to play sports, stay active, and spend time together.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
               <Link
@@ -115,31 +108,12 @@ export default function PlayingFieldsPage() {
         </div>
       </section>
 
-      {/* Impact Stats */}
-      <section className="bg-white py-16">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid gap-6 sm:grid-cols-3">
-            {stats.map((stat) => (
-              <div
-                key={stat.label}
-                className="rounded-2xl bg-cream p-6 text-center ring-1 ring-sand-dark/50"
-              >
-                <p className="text-3xl font-bold text-coral sm:text-4xl">
-                  {stat.value}
-                </p>
-                <p className="mt-2 text-sm text-gray-600">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Video Section - Moved up */}
       <section id="video" className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Watch the Transformation
+              Playing Fields Project Video
             </h2>
             <p className="mt-4 text-lg text-gray-600">
               Watch the early work to turn an empty lot into a community playing field.
@@ -167,7 +141,7 @@ export default function PlayingFieldsPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Construction Progress
+              Photos From the Project
             </h2>
             <p className="mt-4 text-lg text-gray-600">
               See photos from the construction of the playing field.
@@ -230,15 +204,8 @@ export default function PlayingFieldsPage() {
             <div>
               <h2 className="text-2xl font-bold text-gray-900">Our Solution</h2>
               <p className="mt-4 text-lg text-gray-600">
-                We partner with the community to identify suitable land and
-                transform it into safe, well-maintained playing fields. Our
-                fields are designed to support multiple sports and activities.
-              </p>
-              <p className="mt-4 text-lg text-gray-600">
-                But we don&apos;t just build fields - we create programs. Youth
-                sports leagues, fitness classes, and community events ensure the
-                fields are used to their full potential, bringing people
-                together and building a stronger community.
+                The project brings community members together around a shared
+                goal: safe spaces for sports, exercise, and local gatherings.
               </p>
             </div>
           </div>
@@ -250,11 +217,8 @@ export default function PlayingFieldsPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              What We Do
+              Why Playing Fields Matter
             </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              Building spaces and programs for community health.
-            </p>
           </div>
 
           <div className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 lg:max-w-none lg:grid-cols-2">

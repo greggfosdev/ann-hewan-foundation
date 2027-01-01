@@ -28,9 +28,8 @@ const programs = [
   {
     name: "Back 2 School Initiative",
     description:
-      "Every child deserves to start the school year with pride. We provide school supplies, assist students transitioning to high school with uniforms, and help with the purchase of textbooks, supporting over 300 students annually.",
+      "Helping students prepare for school with supplies and learning resources.",
     href: "/programs/back-to-school",
-    stats: { value: "300+", label: "Students Supported" },
     color: "ocean",
     icon: <ProgramIcon kind="education" />,
   },
@@ -39,7 +38,6 @@ const programs = [
     description:
       "The project aims to give young people in Goodwill a safe place to play sports, exercise, and spend time together.",
     href: "/programs/playing-fields",
-    stats: { value: "2024", label: "Groundbreaking" },
     color: "coral",
     icon: <ProgramIcon kind="community" />,
   },
@@ -101,12 +99,14 @@ export default function ProgramsPage() {
                     <div className={`flex h-14 w-14 items-center justify-center rounded-xl ${colors.bg} ${colors.text}`}>
                       {program.icon}
                     </div>
-                    <div className="text-right">
-                      <p className={`text-2xl font-bold ${colors.statText}`}>
-                        {program.stats.value}
-                      </p>
-                      <p className="text-xs text-gray-500">{program.stats.label}</p>
-                    </div>
+                    {program.stats && (
+                      <div className="text-right">
+                        <p className={`text-2xl font-bold ${colors.statText}`}>
+                          {program.stats.value}
+                        </p>
+                        <p className="text-xs text-gray-500">{program.stats.label}</p>
+                      </div>
+                    )}
                   </div>
                   <h2 className="mt-6 text-xl font-bold text-gray-900 group-hover:text-gray-700">
                     {program.name}

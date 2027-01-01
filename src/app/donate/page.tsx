@@ -29,33 +29,9 @@ export default function DonatePage() {
               Make a Difference Today
             </h1>
             <p className="mt-6 text-lg leading-8 text-gray-600">
-              Every dollar helps us feed children, support education, and strengthen
-              Goodwill and surrounding communities. Your gift is tax-deductible.
+              Your donation supports education, nutrition, and community
+              programs in Goodwill and surrounding communities.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust & Impact Strip */}
-      <section className="border-y border-gray-200 bg-white">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-2 gap-4 py-6 sm:grid-cols-4">
-            <div className="text-center">
-              <p className="font-semibold text-gold-dark">School Meals</p>
-              <p className="mt-1 text-xs text-gray-600">Help provide nutritious breakfasts</p>
-            </div>
-            <div className="text-center">
-              <p className="font-semibold text-gold-dark">School Supplies</p>
-              <p className="mt-1 text-xs text-gray-600">Help equip students for class</p>
-            </div>
-            <div className="text-center">
-              <p className="font-semibold text-gold-dark">Uniforms &amp; Textbooks</p>
-              <p className="mt-1 text-xs text-gray-600">Help families cover school essentials</p>
-            </div>
-            <div className="text-center">
-              <p className="font-semibold text-gold-dark">Community Programs</p>
-              <p className="mt-1 text-xs text-gray-600">Support local projects in St. James</p>
-            </div>
           </div>
         </div>
       </section>
@@ -107,42 +83,27 @@ export default function DonatePage() {
         </div>
       </section>
 
-      {/* Where Your Money Goes + Stats */}
+      {/* Where Your Money Goes */}
       <section className="border-t border-gray-200 bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid gap-8 md:grid-cols-3">
-            {/* Transparency */}
-            <div className="md:col-span-2">
-              <h2 className="text-xl font-bold text-gray-900">
-                Where Your Money Goes
-              </h2>
-              <div className="mt-4">
-                <div className="flex justify-between text-sm">
-                  <span className="font-medium text-gray-900">Direct to Programs</span>
-                  <span className="font-bold text-trust-green">100%</span>
-                </div>
-                <div className="mt-2 h-3 w-full overflow-hidden rounded-full bg-gray-100">
-                  <div className="h-full rounded-full bg-trust-green" style={{ width: "100%" }} />
-                </div>
+          <div className="mx-auto max-w-3xl">
+            <h2 className="text-xl font-bold text-gray-900">
+              Where Your Money Goes
+            </h2>
+            <div className="mt-4">
+              <div className="flex justify-between text-sm">
+                <span className="font-medium text-gray-900">Direct to Programs</span>
+                <span className="font-bold text-trust-green">100%</span>
               </div>
-              <p className="mt-4 text-sm text-gray-600">
-                All administrative costs are covered by our founders and board members,
-                ensuring every dollar you donate goes directly to helping children
-                and families in Goodwill and surrounding communities.
-              </p>
-            </div>
-
-            {/* Quick Stats */}
-            <div className="grid grid-cols-2 gap-4 md:grid-cols-1">
-              <div className="rounded-xl bg-cream p-5 text-center">
-                <p className="text-3xl font-bold text-gold">150+</p>
-                <p className="mt-1 text-sm text-gray-600">Children fed daily</p>
-              </div>
-              <div className="rounded-xl bg-cream p-5 text-center">
-                <p className="text-3xl font-bold text-ocean">2010</p>
-                <p className="mt-1 text-sm text-gray-600">Foundation established</p>
+              <div className="mt-2 h-3 w-full overflow-hidden rounded-full bg-gray-100">
+                <div className="h-full rounded-full bg-trust-green" style={{ width: "100%" }} />
               </div>
             </div>
+            <p className="mt-4 text-sm text-gray-600">
+              All administrative costs are covered by our founders and board members,
+              ensuring every dollar you donate goes directly to helping children
+              and families in Goodwill and surrounding communities.
+            </p>
           </div>
         </div>
       </section>

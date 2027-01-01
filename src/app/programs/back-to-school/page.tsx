@@ -10,13 +10,6 @@ export const revalidate = 86400;
 
 export const metadata = getPageMetadata("/programs/back-to-school");
 
-const stats = [
-  { value: "300+", label: "Students Supported" },
-  { value: "5", label: "Schools Served" },
-  { value: "2015", label: "Initiative Launched" },
-  { value: "100%", label: "To Programs" },
-];
-
 const features = [
   {
     title: "School Uniform Distribution",
@@ -39,9 +32,9 @@ const features = [
       "We assist students with proper footwear and other essentials needed for school attendance.",
   },
   {
-    title: "Laptop Awards",
+    title: "Technology for Learning",
     description:
-      "Each year, we award 2 laptops to the top performing students — one male and one female — advancing to high school, empowering them to continue excelling in their education.",
+      "Past support has included laptops for students transitioning to high school.",
   },
 ];
 
@@ -95,10 +88,8 @@ export default function BackToSchoolPage() {
               Back 2 School Initiative
             </h1>
             <p className="mt-6 text-xl leading-8 text-gray-600">
-              Every child deserves to start the school year with pride. We
-              provide school supplies, assist students transitioning to high
-              school with uniforms, and help with the purchase of textbooks
-              and educational resources, supporting over 300 students annually.
+              The Back 2 School Initiative helps students in Goodwill and nearby
+              communities prepare for school with supplies and learning resources.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
               <Link
@@ -146,25 +137,6 @@ export default function BackToSchoolPage() {
           </div>
         </section>
       )}
-
-      {/* Impact Stats */}
-      <section className="bg-white py-16">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
-            {stats.map((stat) => (
-              <div
-                key={stat.label}
-                className="rounded-2xl bg-cream p-6 text-center ring-1 ring-sand-dark/50"
-              >
-                <p className="text-3xl font-bold text-ocean sm:text-4xl">
-                  {stat.value}
-                </p>
-                <p className="mt-2 text-sm text-gray-600">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* 2026 Back to School Event */}
       <section id="back-to-school-2026" className="scroll-mt-24 bg-cream py-16 sm:py-24">
@@ -216,12 +188,11 @@ export default function BackToSchoolPage() {
               August 2026 raffle recap
             </p>
             <h2 className="mt-2 text-2xl font-bold text-gray-900 sm:text-3xl">
-              Back-to-school raffle completed
+              Back 2 School Fundraiser
             </h2>
             <p className="mt-4 text-gray-600">
-              Pete&apos;s 10th Annual Back to School Raffle has concluded, and the
-              winner received a $500 cashier&apos;s check. Thank you to
-              everyone who supported the initiative.
+              Thank you to everyone who supported the initiative through
+              Pete&apos;s 10th Annual Back to School Raffle.
             </p>
             <Link
               href="/raffles/petes-10th-annual-back-to-school-raffle"
@@ -372,11 +343,9 @@ export default function BackToSchoolPage() {
             <div>
               <h2 className="text-2xl font-bold text-gray-900">Our Solution</h2>
               <p className="mt-4 text-lg text-gray-600">
-                Each year before school starts, we host our Back 2 School
-                distribution event where children receive what they need
-                for the school year: backpacks, supplies, and shoes. We also
-                assist students transitioning to high school with uniforms
-                and help with the purchase of textbooks.
+                We help families with school essentials such as backpacks,
+                supplies, uniforms, and textbooks, including support for
+                students transitioning to high school.
               </p>
               <p className="mt-4 text-lg text-gray-600">
                 By providing supplies and assisting with uniforms and textbooks, we remove barriers to education
@@ -428,8 +397,8 @@ export default function BackToSchoolPage() {
               Support Back 2 School
             </h2>
             <p className="mt-4 text-lg text-ocean-light">
-              Help students in Goodwill and surrounding communities get school
-              supplies, uniforms, and textbooks for the school year.
+              Help students in Goodwill and surrounding communities get the
+              resources they need for school.
             </p>
 
             <div className="mt-8">
